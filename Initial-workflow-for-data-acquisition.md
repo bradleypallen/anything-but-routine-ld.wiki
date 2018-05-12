@@ -1,6 +1,6 @@
 The workflow, as it is currently implemented, is shown below:
 
-![[Converting Anything But Routine v4.0 into linked data]](workflow.png)
+![Converting Anything But Routine v4.0 into linked data](https://github.com/bradleypallen/anything-but-routine-ld/blob/master/workflow.png)
 
 In the next few sections we describe the various steps in this workflow. (NOTE: the current implementation has only addressed the ABR A list. Work remains to generalize that into code that processes the entire set of data extracted from ABR, but in the following we'll talk as if that's already done.)
 
