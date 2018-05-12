@@ -10,3 +10,5 @@ This wiki serves to capture the design decision making involved in this project.
 ## Data enhancement
 
 ## Publishing
+
+## Analytics
