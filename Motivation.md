@@ -1,0 +1,7 @@
+## Motivation
+
+I began collecting the work of William S. Burroughs in 1984, when my search for a first edition of Naked Lunch led me to Red Stodolsky’s Baroque Bookstore in Hollywood, CA. Red, a legendary Los Angeles bookman, knew a mark when he saw one; he set the hook deep, and started me on a journey that resulted in a still-growing collection of over 300 items by or about Burroughs. 
+
+Any serious collector of the work of an author depends deeply on a good annotated bibliography. Over the last forty years, a number of dedicated scholars have grappled with documenting Burroughs’ creative output, describing it at a work and instance level across a broad range of genres, from books to mixed media. Particularly challenging is the description of Burroughs’ manifold contributions to periodicals, of which there are hundreds, sometimes appearing in complex ways, e.g., as periodicals-within-periodicals. More than twenty years after Burroughs’ death, his archives continue to yield new works. 
+
+Released in four versions between 2008 and 2016, Brian E.C. Schottlaender’s “ANYTHING BUT ROUTINE: A Selectively Annotated Bibliography of William S. Burroughs v. 4.0” (ABR) is today the standard reference for Burroughs collectors. The convenient fact that ABR is available in PDF makes it straightforward to mine for work and instance data that can be used to describe collection items.
